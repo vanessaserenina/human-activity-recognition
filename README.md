@@ -1,6 +1,16 @@
 # Human Activity Recognition (UCI HAR) with RNN and LSTM
 
-A PyTorch project that classifies human physical activity from smartphone inertial sensor signals. A single Jupyter/Colab notebook (`main.ipynb`) loads the UCI HAR dataset, explores it, builds a subject-aware train/validation split, augments the training data, trains bidirectional **RNN** and **LSTM** classifiers, tunes hyperparameters, retrains the best configurations, evaluates them on the official test set, and includes a single-sample inference demo.
+**Classify activity from smartphone sensor signals and compare how four PyTorch models interpret the same example.**
+
+[Open the notebook](#installation-and-setup) · [Run a prediction](#usage-guide) · [Test results](#results)
+
+## Workflow
+
+The notebook loads the UCI HAR data, builds a subject-aware validation split, and trains and tunes bidirectional RNN and LSTM classifiers. It evaluates the baseline and tuned models on the official test split and includes a way to inspect one prediction across all four models.
+
+## Example walkthrough
+
+Run the inference demo cell and enter a sample number from **1 to 2947**. Review each model's predicted activity, confidence, and ranked scores. The committed notebook records **91.69% accuracy** and **0.9165 macro F1** for the tuned RNN on the full test set.
 
 ## Table of Contents
 
